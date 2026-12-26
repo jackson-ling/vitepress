@@ -444,6 +444,15 @@ export function createThemeConfig(base) {
                         ]
                 }
             ],
+            'docs/考研/': [
+                {
+                    text: '考研',
+                    items:
+                        [
+                            ...setSidebarDefault('/docs/考研/'),
+                        ]
+                }
+            ],
             '/docs/算法/代码随想录/训练营':
                 [
                     {
